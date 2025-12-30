@@ -1,2 +1,2 @@
 # portfolio
-Meu portifólio, onde apresento minha experiências e minha persona profissional.
+Meu portifólio, onde apresento minhas experiências e minha persona profissional.
